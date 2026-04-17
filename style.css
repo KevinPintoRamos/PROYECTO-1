@@ -1,0 +1,122 @@
+body {
+    margin: 0;
+    font-family: Tahoma, Arial, sans-serif;
+    background-color: #cfcfcf;
+}
+
+.container {
+    width: 1100px;
+    margin: 20px auto;
+    border: 1px solid #7f9db9;
+    background-color: #ffffff;
+}
+
+/* HEADER */
+.header {
+    background: linear-gradient(to right, #6fa0c5, #2c5d86);
+    color: white;
+    padding: 10px 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* BANDERA */
+.flag {
+    width: 40px;
+    height: 30px;
+    background: linear-gradient(to bottom, red 33%, yellow 33% 66%, green 66%);
+    border: 1px solid #fff;
+}
+
+/* TEXTO */
+.title {
+    font-size: 34px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.subtitle {
+    font-size: 12px;
+    margin-top: -5px;
+}
+
+.user-info {
+    text-align: right;
+    font-size: 12px;
+}
+
+/* INFO */
+.sub-header {
+    background-color: #e6e6e6;
+    padding: 8px 10px;
+    font-size: 13px;
+    border-bottom: 1px solid #b5b5b5;
+}
+
+/* MAIN */
+.main {
+    display: flex;
+}
+
+/* MENU */
+.sidebar {
+    width: 220px;
+    background-color: #efefef;
+    padding: 10px;
+    border-right: 1px solid #b5b5b5;
+}
+
+.menu-title {
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #1f4e79;
+}
+
+/* BOTONES */
+.button {
+    display: block;
+    width: 100%;
+    margin-bottom: 6px;
+    padding: 6px;
+    text-align: center;
+    border: 1px solid #6d8ea6;
+    background: linear-gradient(#d6e6f5, #9ec2df);
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.button:hover {
+    background: linear-gradient(#e8f2fb, #b3d1ea);
+}
+
+/* CONTENIDO (IMAGEN) */
+.content {
+    flex: 1;
+    position: relative;
+    height: 500px;
+
+    background:
+    linear-gradient(to bottom, rgba(180,210,230,0.6), rgba(20,60,110,0.9)),
+    url('fondo.jpg');
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* TEXTO SOBRE IMAGEN */
+.overlay-text {
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+    color: #ffffff;
+    font-size: 18px;
+    opacity: 0.8;
+}
